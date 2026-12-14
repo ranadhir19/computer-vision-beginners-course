@@ -1,0 +1,13 @@
+# CVB 1.04 — tools note
+#
+# This topic needs Python and NumPy, and no library beyond NumPy.
+# Both are free, ordinary tools:
+#   - Python — free, from python.org or your operating system's
+#     package manager.
+#   - NumPy — free and open source, installed with pip.
+#
+# Install the one library this topic uses with:
+#
+#   pip install numpy
+#
+numpy

@@ -1,0 +1,16 @@
+# CVB 1.03 — tools used by code/cvb_1_03.py
+#
+# Python, NumPy and SciPy are free, ordinary tools.
+# No other tool is needed for this topic.
+#
+# - Python — the programming language the listing is written in.
+# - NumPy — holds the beacon grid and does arithmetic on whole
+#   tables at once.
+# - SciPy — provides the single function convolve2d, from its
+#   signal module, used in the listing only to check the
+#   hand-written convolution loop against a library call.
+#
+# Install with your usual Python package installer, for example:
+#   pip install numpy scipy
+numpy
+scipy

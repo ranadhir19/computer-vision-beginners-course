@@ -1,0 +1,18 @@
+# CVB 1.01 companion code — tools note
+#
+# This topic uses only free, ordinary tools. No version is pinned
+# here: any current, ordinary install of each tool will run the
+# listing in cvb_1_01.py.
+#
+# You need:
+#   Python — the programming language the listing is written in.
+#   NumPy — holds the image as a table of numbers and does
+#           arithmetic on the whole table at once.
+#   Pillow — translates between image files on disk (here, a PNG)
+#            and tables of numbers in memory.
+#
+# Install the two libraries with pip:
+#
+#   pip install numpy Pillow
+numpy
+Pillow

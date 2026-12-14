@@ -1,0 +1,16 @@
+# CVB 1.02 — tools for the Coding Session listing (cvb_1_02.py)
+#
+# Everything here is a free, ordinary tool — the same kit as CVB 1.01.
+# No new library is needed to work in colour, because colour is one
+# more axis on the same table.
+#
+#   Python  — the language the course is written in (python.org)
+#   NumPy   — holds the tables and does arithmetic on whole tables
+#             at once (import name: numpy)
+#   Pillow  — translates between image files on disk and tables in
+#             memory (import name: PIL)
+#
+# Install with:
+#   pip install numpy Pillow
+numpy
+Pillow
